@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.5.5",
+ "date": "2026-12-15",
+ "notes": "Perbaikan: ganti password dari panel client gagal bila nama member berbeda dengan username.",
+ "server": {
+  "sha256": "adb49d79e82db00b08d18c1d3b3cf494f4a952954bb45b2ac2f1fd3b3aa2fbbd",
+  "size": 4580257
+ },
+ "client": {
+  "sha256": "49c21d5450b65dfb62ad483b5ffcd9f7bc7e43123272dfa8634c1dc9f7b99f21",
+  "size": 272341
+ },
+ "sig": "gOH2gt2l2DumGTeUbDMXvrfbGYwfwDoHYR+LLUwmLEfR0bcS+Ozff05PFp5gxi76g8UROmO3/HSIydzYbRgMAg=="
+}

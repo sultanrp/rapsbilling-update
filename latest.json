@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.5.4",
+ "version": "0.5.5",
  "date": "2026-12-15",
- "notes": "Perbaikan: password member warnet boleh 1 karakter juga dari form Tambah member di dashboard.",
+ "notes": "Perbaikan: ganti password dari panel client gagal bila nama member berbeda dengan username.",
  "server": {
-  "sha256": "ecef5964d04fc6d21a96f5030a4b50c35fed93692b4a496a8fb07133d9af2903",
-  "size": 4579489
+  "sha256": "adb49d79e82db00b08d18c1d3b3cf494f4a952954bb45b2ac2f1fd3b3aa2fbbd",
+  "size": 4580257
  },
  "client": {
-  "sha256": "4df44938cc2f404a5aaff8a7b4467e67c32d70cff391ced0acc2f2121cc81226",
-  "size": 272204
+  "sha256": "49c21d5450b65dfb62ad483b5ffcd9f7bc7e43123272dfa8634c1dc9f7b99f21",
+  "size": 272341
  },
- "sig": "5QFlZZaIrjkrimElUPe2mWx3VspEBH+jnML3grN9LT42PleHJfml9fNi5wuGDCIPvjTuxU+Ci7D81EHOvHntBw=="
+ "sig": "gOH2gt2l2DumGTeUbDMXvrfbGYwfwDoHYR+LLUwmLEfR0bcS+Ozff05PFp5gxi76g8UROmO3/HSIydzYbRgMAg=="
 }
