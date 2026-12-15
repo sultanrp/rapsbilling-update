@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.5.3",
+ "version": "0.5.4",
  "date": "2026-12-15",
- "notes": "Versi dasar dengan update otomatis. Tidak ada perubahan untuk PC yang sudah memakai v0.5.3.",
+ "notes": "Perbaikan: password member warnet boleh 1 karakter juga dari form Tambah member di dashboard.",
  "server": {
-  "sha256": "d3bbf48cb19be41540f60a48b839b0fe88ec31e0edb5d918489bd83afe584c80",
-  "size": 4579517
+  "sha256": "ecef5964d04fc6d21a96f5030a4b50c35fed93692b4a496a8fb07133d9af2903",
+  "size": 4579489
  },
  "client": {
-  "sha256": "39f510ad8f6574ab53526563106f039709f8eac397ecbde3de6f4752e8d58cf9",
+  "sha256": "4df44938cc2f404a5aaff8a7b4467e67c32d70cff391ced0acc2f2121cc81226",
   "size": 272204
  },
- "sig": "I9VlChB+QRh0ps/ncSEOi4XuV1MvJK0hMkOwD0AQKajbkGngYYRsCS0XWu6s0uBmiGkIg92SOdgcWmYlxBXpAw=="
+ "sig": "5QFlZZaIrjkrimElUPe2mWx3VspEBH+jnML3grN9LT42PleHJfml9fNi5wuGDCIPvjTuxU+Ci7D81EHOvHntBw=="
 }
