@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.5.3",
+ "date": "2026-12-15",
+ "notes": "Versi dasar dengan update otomatis. Tidak ada perubahan untuk PC yang sudah memakai v0.5.3.",
+ "server": {
+  "sha256": "d3bbf48cb19be41540f60a48b839b0fe88ec31e0edb5d918489bd83afe584c80",
+  "size": 4579517
+ },
+ "client": {
+  "sha256": "39f510ad8f6574ab53526563106f039709f8eac397ecbde3de6f4752e8d58cf9",
+  "size": 272204
+ },
+ "sig": "I9VlChB+QRh0ps/ncSEOi4XuV1MvJK0hMkOwD0AQKajbkGngYYRsCS0XWu6s0uBmiGkIg92SOdgcWmYlxBXpAw=="
+}
