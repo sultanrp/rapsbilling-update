@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.6.5",
+ "date": "2026-12-16",
+ "notes": "0.6.5: build uji coba Harapan Indah, penanda MODE DEMO di dashboard",
+ "server": {
+  "sha256": "c200e793ee600ac8bd84f4fc80785b7e3dc0f92e200b9ad859b8bdf7fe1a1024",
+  "size": 4624164
+ },
+ "client": {
+  "sha256": "6b806f3d886d1759635907ad953a4fc782b052f49893c5a74643b39d0622c0fd",
+  "size": 2964559
+ },
+ "sig": "xakmYNz2enjA11Exz4KmzolQrZ8ilTKCPXWum76euO3Cacv9Eh1+mxu8GJIw3rzdrNIzhHp7eLb4jVSUxbLFDA=="
+}

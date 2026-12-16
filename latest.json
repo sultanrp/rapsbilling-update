@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.6.4",
+ "version": "0.6.5",
  "date": "2026-12-16",
- "notes": "Mode demo (data contoh untuk presentasi/pelatihan) di Pengaturan > Backup; perbaikan menit main sesi selesai; tombol Kontrol massal tidak terpotong",
+ "notes": "0.6.5: build uji coba Harapan Indah, penanda MODE DEMO di dashboard",
  "server": {
-  "sha256": "5680b72dbff2797e04cf9c513f4376571b21eb13025a188a20c8243e8a4d0cfd",
-  "size": 4623681
+  "sha256": "c200e793ee600ac8bd84f4fc80785b7e3dc0f92e200b9ad859b8bdf7fe1a1024",
+  "size": 4624164
  },
  "client": {
-  "sha256": "46beff526467a7071c121e8196f4bed45424ff13764c6524ce541785884d103b",
+  "sha256": "6b806f3d886d1759635907ad953a4fc782b052f49893c5a74643b39d0622c0fd",
   "size": 2964559
  },
- "sig": "YcT9PU4SNciAAQhHU5qHrBe4lcO1YKJnOagqEXJZDviTmrDCL+cQpsVwlFVoilIqH+bwWZYTeXpWAzpUlbnfCg=="
+ "sig": "xakmYNz2enjA11Exz4KmzolQrZ8ilTKCPXWum76euO3Cacv9Eh1+mxu8GJIw3rzdrNIzhHp7eLb4jVSUxbLFDA=="
 }
