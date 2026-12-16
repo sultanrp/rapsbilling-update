@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.5.8",
+ "version": "0.5.9",
  "date": "2026-12-16",
- "notes": "MAC PC dibaca dari tabel ARP server; MAC tampil di detail dan bisa diisi manual.",
+ "notes": "MAC PC dibaca 3 cara dan diulang tiap menit; Remote VNC diperbaiki otomatis bila gagal.",
  "server": {
-  "sha256": "ec3b7d0897a2efe00c85719683b72369dcdc8d7e92fbe5bfa843013183942d39",
-  "size": 4587773
+  "sha256": "2208aed96fe9ec79e075ccf742bc1d68649ea1e9ac6657c474a734d3ee9a2a79",
+  "size": 4591446
  },
  "client": {
-  "sha256": "d89b9d0f79e33cd59f0e9575e871abfc3be36f7f09807cf22796f07c411083e1",
-  "size": 272928
+  "sha256": "6c6daf77faeaa5ab494653d1c0a902a2f5505b897545cd2621fd943dd345ec21",
+  "size": 273585
  },
- "sig": "ATYiRyvm8Vc/22z2jm7mk7ZdAs16HrUwAtEJHFOlP2lccIG9Mhh7ilecU4E+Ocv1G+/rhoMDSxh5L52QTnIuDQ=="
+ "sig": "of5Cz9sEMGHUb/Llr9RDjrUdJ+UZ9+3ImUBnGAPh6+3hQg5qyx7f2CNwnBfvWA/zsoR3L2NNj/xT4W5z0M2jAQ=="
 }
