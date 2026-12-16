@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.6.4",
+ "date": "2026-12-16",
+ "notes": "Mode demo (data contoh untuk presentasi/pelatihan) di Pengaturan > Backup; perbaikan menit main sesi selesai; tombol Kontrol massal tidak terpotong",
+ "server": {
+  "sha256": "5680b72dbff2797e04cf9c513f4376571b21eb13025a188a20c8243e8a4d0cfd",
+  "size": 4623681
+ },
+ "client": {
+  "sha256": "46beff526467a7071c121e8196f4bed45424ff13764c6524ce541785884d103b",
+  "size": 2964559
+ },
+ "sig": "YcT9PU4SNciAAQhHU5qHrBe4lcO1YKJnOagqEXJZDviTmrDCL+cQpsVwlFVoilIqH+bwWZYTeXpWAzpUlbnfCg=="
+}
