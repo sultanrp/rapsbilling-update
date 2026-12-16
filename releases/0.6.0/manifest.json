@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.6.0",
+ "date": "2026-12-16",
+ "notes": "Remote VNC: alasan penolakan terbaca + perbaikan otomatis; blokir TigerVNC dimatikan.",
+ "server": {
+  "sha256": "b83d6af3d4ece75e5be0cb101b675e1b15b5b965fc7257a4f493afcadf0372cd",
+  "size": 4596442
+ },
+ "client": {
+  "sha256": "1668de22c8312ddfd8ccc41b8b1ace7f5fae24d87a4f19c1c66a95b4570b52b5",
+  "size": 273789
+ },
+ "sig": "6jVR7L/jDBeIhTPVbYwTaM1QQHpbFHJVsH+bEHyG1+hEWAQcOvAkoAYRu0IU6l/uih+Tt2iac1a2Xyp6jHNhCA=="
+}

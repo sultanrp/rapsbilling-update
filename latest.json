@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.5.9",
+ "version": "0.6.0",
  "date": "2026-12-16",
- "notes": "MAC PC dibaca 3 cara dan diulang tiap menit; Remote VNC diperbaiki otomatis bila gagal.",
+ "notes": "Remote VNC: alasan penolakan terbaca + perbaikan otomatis; blokir TigerVNC dimatikan.",
  "server": {
-  "sha256": "2208aed96fe9ec79e075ccf742bc1d68649ea1e9ac6657c474a734d3ee9a2a79",
-  "size": 4591446
+  "sha256": "b83d6af3d4ece75e5be0cb101b675e1b15b5b965fc7257a4f493afcadf0372cd",
+  "size": 4596442
  },
  "client": {
-  "sha256": "6c6daf77faeaa5ab494653d1c0a902a2f5505b897545cd2621fd943dd345ec21",
-  "size": 273585
+  "sha256": "1668de22c8312ddfd8ccc41b8b1ace7f5fae24d87a4f19c1c66a95b4570b52b5",
+  "size": 273789
  },
- "sig": "of5Cz9sEMGHUb/Llr9RDjrUdJ+UZ9+3ImUBnGAPh6+3hQg5qyx7f2CNwnBfvWA/zsoR3L2NNj/xT4W5z0M2jAQ=="
+ "sig": "6jVR7L/jDBeIhTPVbYwTaM1QQHpbFHJVsH+bEHyG1+hEWAQcOvAkoAYRu0IU6l/uih+Tt2iac1a2Xyp6jHNhCA=="
 }
