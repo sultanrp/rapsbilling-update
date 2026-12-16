@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.5.8",
+ "date": "2026-12-16",
+ "notes": "MAC PC dibaca dari tabel ARP server; MAC tampil di detail dan bisa diisi manual.",
+ "server": {
+  "sha256": "ec3b7d0897a2efe00c85719683b72369dcdc8d7e92fbe5bfa843013183942d39",
+  "size": 4587773
+ },
+ "client": {
+  "sha256": "d89b9d0f79e33cd59f0e9575e871abfc3be36f7f09807cf22796f07c411083e1",
+  "size": 272928
+ },
+ "sig": "ATYiRyvm8Vc/22z2jm7mk7ZdAs16HrUwAtEJHFOlP2lccIG9Mhh7ilecU4E+Ocv1G+/rhoMDSxh5L52QTnIuDQ=="
+}

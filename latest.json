@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.5.7",
+ "version": "0.5.8",
  "date": "2026-12-16",
- "notes": "Nyalakan PC (Wake-on-LAN) di klik kanan PC dan Kontrol massal.",
+ "notes": "MAC PC dibaca dari tabel ARP server; MAC tampil di detail dan bisa diisi manual.",
  "server": {
-  "sha256": "7b09dbbd5d328a9ae11dae88901157f3809d1e03bc2d4722ae97f78c330dd665",
-  "size": 4585628
+  "sha256": "ec3b7d0897a2efe00c85719683b72369dcdc8d7e92fbe5bfa843013183942d39",
+  "size": 4587773
  },
  "client": {
-  "sha256": "875326f41c707ed79f51166dea561991d26e2b3da6ae7039376cc45d7c720acf",
+  "sha256": "d89b9d0f79e33cd59f0e9575e871abfc3be36f7f09807cf22796f07c411083e1",
   "size": 272928
  },
- "sig": "amIo5CNjhGgGbGkNJ4ECfgM/U6R6lMWsSCTG4kS/cMB4RHYoEFFJCsmu580672XopgqXHjvIn/a84KSMbcgBCg=="
+ "sig": "ATYiRyvm8Vc/22z2jm7mk7ZdAs16HrUwAtEJHFOlP2lccIG9Mhh7ilecU4E+Ocv1G+/rhoMDSxh5L52QTnIuDQ=="
 }
