@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.6.9",
+ "date": "2026-12-16",
+ "notes": "TV PS: sambungan ADB dijaga terus seperti DragonPlay (perbaikan TV tidak mau menyala), pilihan pakai adb.exe + cari adb.exe otomatis",
+ "server": {
+  "sha256": "0452993d74d95a096a9d317703b6881a968ae98fd1a3f75c3628446365ee88e8",
+  "size": 4637198
+ },
+ "client": {
+  "sha256": "ae830ac5a790a70417dd60442f7e050b67b8397850fdd4c7f2f25bcdef3e58b7",
+  "size": 2964624
+ },
+ "sig": "oAwjGZhr0/X8e3q3R+3a/wWTBegzL9BINkUDyCIuEgnHPwhLV2ATbevJMrP61hbz8ZC09HvSFP6d5RcsVC5pBA=="
+}
