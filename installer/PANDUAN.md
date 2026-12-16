@@ -1,4 +1,4 @@
-# Billing Rapsstation (prototipe v0.6.7)
+# Billing Rapsstation (prototipe v0.6.8)
 
 Aplikasi billing gabungan warnet (PC) dan rental PS. Terdiri dari dua aplikasi Windows:
 
@@ -13,11 +13,21 @@ Pembayaran tidak ada di aplikasi ini. Tagihan dan top up tetap dibayar lewat QRI
 
 | File / folder | Keterangan |
 | --- | --- |
-| `RapsBillingServer-Setup-0.6.7-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
-| `RapsBillingClient-Setup-0.6.7.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
+| `RapsBillingServer-Setup-0.6.8-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
+| `RapsBillingClient-Setup-0.6.8.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
 | `RapsBilling-v0.6.1-lokal-portable.zip` | Versi tanpa installer (folder RapsBillingServer dan RapsBillingClient) |
 
 Versi cloud belum dikirim dulu sampai versi lokal sudah pas.
+
+## Yang baru di v0.6.8
+
+- Layar login PC client **tidak lagi menampilkan daftar harga** (pilihan "Tampilkan daftar harga" di Pengaturan juga dihapus).
+- **Perbaikan "paket 500"**: server billing (exe) selalu gagal mengirim file update ke PC client (HTTP 500), jadi update client lewat LAN tidak pernah jalan sejak v0.5.3. Sudah diperbaiki di server. Cukup perbarui **server** ke 0.6.8; client lama (mis. 0.6.5) lalu bisa diperbarui dari dashboard tanpa instal ulang.
+- **Update client sekarang** tidak lagi diam. Bila tidak ada yang bisa dipasang, muncul pesan:
+  - "Server belum punya paket update client": isi token GitHub di Kelola > Pengaturan > Update, lalu Cek update sekarang.
+  - "Client sudah versi X (paket di server X)": server perlu diperbarui dulu.
+  - Bila berhasil: "Update client 0.6.5 → 0.6.8", lalu client jalan ulang sendiri.
+- Ingat: PC client mengambil update dari **PC server billing**, bukan langsung dari GitHub. Jadi server harus diperbarui lebih dulu.
 
 ## Yang baru di v0.6.7 (TV PS seperti DragonPlay)
 
@@ -369,7 +379,7 @@ Catatan ADB bawaan:
 ## 2. Pasang client di PC warnet (CCBoot)
 
 1. Di server CCBoot, masuk mode **Super User** untuk satu PC client.
-2. Jalankan **RapsBillingClient-Setup-0.6.7.exe**.
+2. Jalankan **RapsBillingClient-Setup-0.6.8.exe**.
 3. Di halaman **Alamat server billing**, isi IP PC operator (contoh `192.168.1.10`) dan port (8080).
    - Jika IP dikosongkan, client mencari server sendiri di jaringan lewat UDP 47130.
    - Jika IP yang diisi salah atau berubah, client juga otomatis mencari server setelah beberapa kali gagal terhubung.
@@ -379,7 +389,7 @@ Catatan ADB bawaan:
 5. Selesai. Simpan perubahan image di CCBoot seperti biasa. Semua PC yang boot dari image itu akan punya client.
 6. Di dashboard **Pengaturan > Unit**, daftarkan setiap PC dengan **Kode unit = nama komputer** client. Tombol **Tambah banyak** bisa membuat PC-01 sampai PC-28 sekaligus. Kategori bisa diatur nanti dari **Harga & Paket > Atur unit**.
 
-Pemasangan tanpa tampilan (untuk teknisi): `RapsBillingClient-Setup-0.6.7.exe /S /IP=192.168.1.10 /PORT=8080`. Opsi lain: `/UNIT=PC-01`, `/NOLOCK`, `/NOAUTOSTART`.
+Pemasangan tanpa tampilan (untuk teknisi): `RapsBillingClient-Setup-0.6.8.exe /S /IP=192.168.1.10 /PORT=8080`. Opsi lain: `/UNIT=PC-01`, `/NOLOCK`, `/NOAUTOSTART`.
 
 Menutup client (untuk teknisi): tekan **Ctrl+Alt+Shift+Q** di layar kunci, lalu masukkan password admin dashboard.
 

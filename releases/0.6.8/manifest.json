@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.6.8",
+ "date": "2026-12-16",
+ "notes": "Perbaikan update client lewat LAN (paket 500), harga dihapus dari layar login client, pesan jelas Update client sekarang",
+ "server": {
+  "sha256": "c1595bd6c9b7bdc74ad31825ab18ad3bb329bf56ec0d1f6de8174b1b09a70e50",
+  "size": 4625316
+ },
+ "client": {
+  "sha256": "f1edd8067316b8a3cd7f1fb2219781baf3294438e3a15ddb8c2e32d0b9eae376",
+  "size": 2964624
+ },
+ "sig": "dTV91FNPn2B/E9/fI3Q0BB/nMypvWWD6nChNmub1bUxbfi2QGvwJu/XUBu2GEvt/9s21G+5wVhW5g7BKtI3iAA=="
+}
