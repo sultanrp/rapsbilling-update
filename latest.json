@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.5.5",
- "date": "2026-12-15",
- "notes": "Perbaikan: ganti password dari panel client gagal bila nama member berbeda dengan username.",
+ "version": "0.5.6",
+ "date": "2026-12-16",
+ "notes": "Chat: kolom ketik tidak terpotong lagi saat di-scroll; tombol Hapus chat per PC.",
  "server": {
-  "sha256": "adb49d79e82db00b08d18c1d3b3cf494f4a952954bb45b2ac2f1fd3b3aa2fbbd",
-  "size": 4580257
+  "sha256": "b966397a5ec0fbf84612c45fa82403b6ec79d2693906287692f4c72d7cfdad46",
+  "size": 4582567
  },
  "client": {
-  "sha256": "49c21d5450b65dfb62ad483b5ffcd9f7bc7e43123272dfa8634c1dc9f7b99f21",
-  "size": 272341
+  "sha256": "49bc721bcc91f7727987324fadcad7fd9d41d82b51be618243e1e794ae652f26",
+  "size": 272492
  },
- "sig": "gOH2gt2l2DumGTeUbDMXvrfbGYwfwDoHYR+LLUwmLEfR0bcS+Ozff05PFp5gxi76g8UROmO3/HSIydzYbRgMAg=="
+ "sig": "TOmyJxwhnbloEhYzKe+BplUm3jlaTmykON0/13Sre6zjEZEuvBjbPRD7bSmgnDxCvbeYvYxH/4I8rvaytH4KBg=="
 }

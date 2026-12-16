@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.5.6",
+ "date": "2026-12-16",
+ "notes": "Chat: kolom ketik tidak terpotong lagi saat di-scroll; tombol Hapus chat per PC.",
+ "server": {
+  "sha256": "b966397a5ec0fbf84612c45fa82403b6ec79d2693906287692f4c72d7cfdad46",
+  "size": 4582567
+ },
+ "client": {
+  "sha256": "49bc721bcc91f7727987324fadcad7fd9d41d82b51be618243e1e794ae652f26",
+  "size": 272492
+ },
+ "sig": "TOmyJxwhnbloEhYzKe+BplUm3jlaTmykON0/13Sre6zjEZEuvBjbPRD7bSmgnDxCvbeYvYxH/4I8rvaytH4KBg=="
+}
