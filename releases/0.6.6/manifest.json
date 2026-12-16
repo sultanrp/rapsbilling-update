@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.6.6",
+ "date": "2026-12-16",
+ "notes": "0.6.6: label jenis kategori, filter jam di Transaksi, mode demo dihapus (data asli dipulihkan otomatis)",
+ "server": {
+  "sha256": "b3dd95ba1fc46dc431179464de6198890cd75c1ee5b0247bb8ba586097637a8f",
+  "size": 4622839
+ },
+ "client": {
+  "sha256": "ea556a26df3101aa5ca5b2593d183bdadf5aa3b2a3ff76d49127526ce27679e2",
+  "size": 2964559
+ },
+ "sig": "Ie9i5TRzV2BzIavZuXoFsyIwtsFYjoTn89pDNCEPwHB4dsN3Xsh6Eeai2XPLlR/mmGXChe6HOhe4UacnIE+wCQ=="
+}

@@ -1,4 +1,4 @@
-# Billing Rapsstation (prototipe v0.6.5)
+# Billing Rapsstation (prototipe v0.6.6)
 
 Aplikasi billing gabungan warnet (PC) dan rental PS. Terdiri dari dua aplikasi Windows:
 
@@ -13,11 +13,17 @@ Pembayaran tidak ada di aplikasi ini. Tagihan dan top up tetap dibayar lewat QRI
 
 | File / folder | Keterangan |
 | --- | --- |
-| `RapsBillingServer-Setup-0.6.5-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
-| `RapsBillingClient-Setup-0.6.5.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
+| `RapsBillingServer-Setup-0.6.6-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
+| `RapsBillingClient-Setup-0.6.6.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
 | `RapsBilling-v0.6.1-lokal-portable.zip` | Versi tanpa installer (folder RapsBillingServer dan RapsBillingClient) |
 
 Versi cloud belum dikirim dulu sampai versi lokal sudah pas.
+
+## Yang baru di v0.6.6
+
+- **Harga & Paket**: tombol pilihan "Warnet (PC) / Rental PS" di kartu kategori dihapus. Jenis kategori sekarang hanya tampil sebagai label, karena jenis ditentukan saat kategori dibuat (Tambah kategori > Jenis).
+- **Mode demo dihapus** (menu Pengaturan > Backup dan pita oranye). Kalau server masih dalam mode demo saat diperbarui ke versi ini, data asli dikembalikan otomatis saat aplikasi server menyala.
+- **Transaksi > filter jam**: pilih jam mulai sesi, misalnya 18:00 s/d 22:00. Rentang boleh melewati tengah malam (misal 22:00 s/d 06:00). Ringkasan di atas tabel dan Ekspor CSV ikut filter ini.
 
 ## Yang baru di v0.6.5 (build uji coba Harapan Indah)
 
@@ -356,7 +362,7 @@ Catatan ADB bawaan:
 ## 2. Pasang client di PC warnet (CCBoot)
 
 1. Di server CCBoot, masuk mode **Super User** untuk satu PC client.
-2. Jalankan **RapsBillingClient-Setup-0.6.5.exe**.
+2. Jalankan **RapsBillingClient-Setup-0.6.6.exe**.
 3. Di halaman **Alamat server billing**, isi IP PC operator (contoh `192.168.1.10`) dan port (8080).
    - Jika IP dikosongkan, client mencari server sendiri di jaringan lewat UDP 47130.
    - Jika IP yang diisi salah atau berubah, client juga otomatis mencari server setelah beberapa kali gagal terhubung.
@@ -366,7 +372,7 @@ Catatan ADB bawaan:
 5. Selesai. Simpan perubahan image di CCBoot seperti biasa. Semua PC yang boot dari image itu akan punya client.
 6. Di dashboard **Pengaturan > Unit**, daftarkan setiap PC dengan **Kode unit = nama komputer** client. Tombol **Tambah banyak** bisa membuat PC-01 sampai PC-28 sekaligus. Kategori bisa diatur nanti dari **Harga & Paket > Atur unit**.
 
-Pemasangan tanpa tampilan (untuk teknisi): `RapsBillingClient-Setup-0.6.5.exe /S /IP=192.168.1.10 /PORT=8080`. Opsi lain: `/UNIT=PC-01`, `/NOLOCK`, `/NOAUTOSTART`.
+Pemasangan tanpa tampilan (untuk teknisi): `RapsBillingClient-Setup-0.6.6.exe /S /IP=192.168.1.10 /PORT=8080`. Opsi lain: `/UNIT=PC-01`, `/NOLOCK`, `/NOAUTOSTART`.
 
 Menutup client (untuk teknisi): tekan **Ctrl+Alt+Shift+Q** di layar kunci, lalu masukkan password admin dashboard.
 
