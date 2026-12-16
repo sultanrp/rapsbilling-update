@@ -1,0 +1,29 @@
+# Buat GitHub Release otomatis setiap ada versi baru (latest.json berubah).
+# Installer diambil dari folder installer/. Bila release versi itu sudah ada, dilewati.
+name: Release otomatis
+on:
+  push:
+    branches: [main]
+    paths: [latest.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buat release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(jq -r .version latest.json)
+          NOTES=$(jq -r '.notes // ""' latest.json)
+          if gh release view "v$V" >/dev/null 2>&1; then
+            echo "Release v$V sudah ada, dilewati."
+            exit 0
+          fi
+          shopt -s nullglob
+          FILES=(installer/*-"$V"*.exe)
+          if [ ${#FILES[@]} -eq 0 ]; then echo "Installer v$V tidak ditemukan di installer/"; exit 1; fi
+          gh release create "v$V" "${FILES[@]}" --target "$GITHUB_SHA" --title "RapsBilling v$V" --notes "$NOTES"
