@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.6.1",
+ "version": "0.6.2",
  "date": "2026-12-16",
- "notes": "Remote cepat: video langsung WebRTC hingga 30 fps + kontrol mouse/keyboard dengan indikator input",
+ "notes": "Kontrol mouse/keyboard remote langsung dari client + status kontrol di viewer; versi client di layar kunci; tombol Update client sekarang; status update client di Pengaturan > Update",
  "server": {
-  "sha256": "2ba48109b9d665b8718121723e4d77d59e4f482dc07ff6c960207327948e47cb",
-  "size": 4600887
+  "sha256": "d35088d776ce6418f4aa03f8eb14686e89ac1411b89c228fac48d62d9d044066",
+  "size": 4605694
  },
  "client": {
-  "sha256": "85370cfee2c13c35c907b864f1e9338f918824fbd5f545dff484e71d7859b259",
-  "size": 278467
+  "sha256": "a82c03ca0e34da7c994de369c00f6a6a68e3ae1c5aaea4efa81ef2b9dc07eb9e",
+  "size": 2964559
  },
- "sig": "DLTbGcDyQC2v20xOBwqgvoV0RC0VyTwzHORxGkJMOnmn+wdfGCfHkRlkSfZMiGUCqj/1KJOqjKFzcMIb6VLvAg=="
+ "sig": "I0c87WLg4o36d6tIGzjmcLt1wIIg1k8zA0on0Odlb6N4yrWt08mCq7zwtdqrpg8YcKvVAm/ExCXoBJiO1YEaDA=="
 }
