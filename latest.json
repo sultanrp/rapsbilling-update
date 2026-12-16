@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.6.0",
+ "version": "0.6.1",
  "date": "2026-12-16",
- "notes": "Remote VNC: alasan penolakan terbaca + perbaikan otomatis; blokir TigerVNC dimatikan.",
+ "notes": "Remote cepat: video langsung WebRTC hingga 30 fps + kontrol mouse/keyboard dengan indikator input",
  "server": {
-  "sha256": "b83d6af3d4ece75e5be0cb101b675e1b15b5b965fc7257a4f493afcadf0372cd",
-  "size": 4596442
+  "sha256": "2ba48109b9d665b8718121723e4d77d59e4f482dc07ff6c960207327948e47cb",
+  "size": 4600887
  },
  "client": {
-  "sha256": "1668de22c8312ddfd8ccc41b8b1ace7f5fae24d87a4f19c1c66a95b4570b52b5",
-  "size": 273789
+  "sha256": "85370cfee2c13c35c907b864f1e9338f918824fbd5f545dff484e71d7859b259",
+  "size": 278467
  },
- "sig": "6jVR7L/jDBeIhTPVbYwTaM1QQHpbFHJVsH+bEHyG1+hEWAQcOvAkoAYRu0IU6l/uih+Tt2iac1a2Xyp6jHNhCA=="
+ "sig": "DLTbGcDyQC2v20xOBwqgvoV0RC0VyTwzHORxGkJMOnmn+wdfGCfHkRlkSfZMiGUCqj/1KJOqjKFzcMIb6VLvAg=="
 }

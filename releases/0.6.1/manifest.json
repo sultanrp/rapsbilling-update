@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.6.1",
+ "date": "2026-12-16",
+ "notes": "Remote cepat: video langsung WebRTC hingga 30 fps + kontrol mouse/keyboard dengan indikator input",
+ "server": {
+  "sha256": "2ba48109b9d665b8718121723e4d77d59e4f482dc07ff6c960207327948e47cb",
+  "size": 4600887
+ },
+ "client": {
+  "sha256": "85370cfee2c13c35c907b864f1e9338f918824fbd5f545dff484e71d7859b259",
+  "size": 278467
+ },
+ "sig": "DLTbGcDyQC2v20xOBwqgvoV0RC0VyTwzHORxGkJMOnmn+wdfGCfHkRlkSfZMiGUCqj/1KJOqjKFzcMIb6VLvAg=="
+}
