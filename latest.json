@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.5.6",
+ "version": "0.5.7",
  "date": "2026-12-16",
- "notes": "Chat: kolom ketik tidak terpotong lagi saat di-scroll; tombol Hapus chat per PC.",
+ "notes": "Nyalakan PC (Wake-on-LAN) di klik kanan PC dan Kontrol massal.",
  "server": {
-  "sha256": "b966397a5ec0fbf84612c45fa82403b6ec79d2693906287692f4c72d7cfdad46",
-  "size": 4582567
+  "sha256": "7b09dbbd5d328a9ae11dae88901157f3809d1e03bc2d4722ae97f78c330dd665",
+  "size": 4585628
  },
  "client": {
-  "sha256": "49bc721bcc91f7727987324fadcad7fd9d41d82b51be618243e1e794ae652f26",
-  "size": 272492
+  "sha256": "875326f41c707ed79f51166dea561991d26e2b3da6ae7039376cc45d7c720acf",
+  "size": 272928
  },
- "sig": "TOmyJxwhnbloEhYzKe+BplUm3jlaTmykON0/13Sre6zjEZEuvBjbPRD7bSmgnDxCvbeYvYxH/4I8rvaytH4KBg=="
+ "sig": "amIo5CNjhGgGbGkNJ4ECfgM/U6R6lMWsSCTG4kS/cMB4RHYoEFFJCsmu580672XopgqXHjvIn/a84KSMbcgBCg=="
 }

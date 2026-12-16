@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.5.7",
+ "date": "2026-12-16",
+ "notes": "Nyalakan PC (Wake-on-LAN) di klik kanan PC dan Kontrol massal.",
+ "server": {
+  "sha256": "7b09dbbd5d328a9ae11dae88901157f3809d1e03bc2d4722ae97f78c330dd665",
+  "size": 4585628
+ },
+ "client": {
+  "sha256": "875326f41c707ed79f51166dea561991d26e2b3da6ae7039376cc45d7c720acf",
+  "size": 272928
+ },
+ "sig": "amIo5CNjhGgGbGkNJ4ECfgM/U6R6lMWsSCTG4kS/cMB4RHYoEFFJCsmu580672XopgqXHjvIn/a84KSMbcgBCg=="
+}
