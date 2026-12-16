@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.6.7",
+ "date": "2026-12-16",
+ "notes": "0.6.7: TV seperti DragonPlay (off=SLEEP 223, on=WAKEUP 224, dicoba ulang tiap 20 detik, tanpa POWER)",
+ "server": {
+  "sha256": "0104c0f9f74330505698c6f02d09981c2bfd08e2dfa3625d2802e2ce485450c6",
+  "size": 4624372
+ },
+ "client": {
+  "sha256": "294037f1c7e7a06c5130623893534f06a214c85fadcb07ea5210da3135b727c8",
+  "size": 2964559
+ },
+ "sig": "KtJt6tTXso3HZiuGXtUwlwMP0U4chwLGlp7MqNiarbkOu28q4txxI6ywGzVcBvTED6KgocSnXLHdjmNHPc9sBw=="
+}

@@ -1,4 +1,4 @@
-# Billing Rapsstation (prototipe v0.6.6)
+# Billing Rapsstation (prototipe v0.6.7)
 
 Aplikasi billing gabungan warnet (PC) dan rental PS. Terdiri dari dua aplikasi Windows:
 
@@ -13,11 +13,18 @@ Pembayaran tidak ada di aplikasi ini. Tagihan dan top up tetap dibayar lewat QRI
 
 | File / folder | Keterangan |
 | --- | --- |
-| `RapsBillingServer-Setup-0.6.6-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
-| `RapsBillingClient-Setup-0.6.6.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
+| `RapsBillingServer-Setup-0.6.7-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
+| `RapsBillingClient-Setup-0.6.7.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
 | `RapsBilling-v0.6.1-lokal-portable.zip` | Versi tanpa installer (folder RapsBillingServer dan RapsBillingClient) |
 
 Versi cloud belum dikirim dulu sampai versi lokal sudah pas.
+
+## Yang baru di v0.6.7 (TV PS seperti DragonPlay)
+
+- **Matikan TV = SLEEP (kode 223)**, sama seperti DragonPlay, termasuk tombol Off manual dan matikan otomatis. Sebelumnya tombol Off memakai POWER (26) yang di TV Xiaomi membuat jaringan TV ikut mati, sehingga TV tidak bisa dinyalakan lagi dari aplikasi.
+- **Nyalakan TV = WAKEUP (kode 224) saja.** Tombol POWER otomatis setelah WAKEUP dihapus, karena POWER itu bolak-balik dan bisa mematikan lagi TV yang sedang menyala.
+- **Dicoba terus seperti DragonPlay**: setiap 20 detik server mengecek TV. Selama sesi berjalan (tidak dijeda) dan TV masih tidur, WAKEUP dikirim lagi sampai TV menyala. TV yang tidak terjangkau di-ping dulu lalu dicoba lagi. Tercatat di Log sebagai `tv.wakeRetry`.
+- Penting: matikan TV lewat aplikasi (SLEEP), jangan cabut listriknya. TV yang dicabut listriknya tidak bisa dinyalakan lewat jaringan oleh aplikasi mana pun.
 
 ## Yang baru di v0.6.6
 
@@ -362,7 +369,7 @@ Catatan ADB bawaan:
 ## 2. Pasang client di PC warnet (CCBoot)
 
 1. Di server CCBoot, masuk mode **Super User** untuk satu PC client.
-2. Jalankan **RapsBillingClient-Setup-0.6.6.exe**.
+2. Jalankan **RapsBillingClient-Setup-0.6.7.exe**.
 3. Di halaman **Alamat server billing**, isi IP PC operator (contoh `192.168.1.10`) dan port (8080).
    - Jika IP dikosongkan, client mencari server sendiri di jaringan lewat UDP 47130.
    - Jika IP yang diisi salah atau berubah, client juga otomatis mencari server setelah beberapa kali gagal terhubung.
@@ -372,7 +379,7 @@ Catatan ADB bawaan:
 5. Selesai. Simpan perubahan image di CCBoot seperti biasa. Semua PC yang boot dari image itu akan punya client.
 6. Di dashboard **Pengaturan > Unit**, daftarkan setiap PC dengan **Kode unit = nama komputer** client. Tombol **Tambah banyak** bisa membuat PC-01 sampai PC-28 sekaligus. Kategori bisa diatur nanti dari **Harga & Paket > Atur unit**.
 
-Pemasangan tanpa tampilan (untuk teknisi): `RapsBillingClient-Setup-0.6.6.exe /S /IP=192.168.1.10 /PORT=8080`. Opsi lain: `/UNIT=PC-01`, `/NOLOCK`, `/NOAUTOSTART`.
+Pemasangan tanpa tampilan (untuk teknisi): `RapsBillingClient-Setup-0.6.7.exe /S /IP=192.168.1.10 /PORT=8080`. Opsi lain: `/UNIT=PC-01`, `/NOLOCK`, `/NOAUTOSTART`.
 
 Menutup client (untuk teknisi): tekan **Ctrl+Alt+Shift+Q** di layar kunci, lalu masukkan password admin dashboard.
 
