@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.7.2",
+ "version": "0.7.3",
  "date": "2026-12-17",
- "notes": "Daftar member per halaman (50 member per halaman) agar ringan setelah import ribuan member Cyberindo.",
+ "notes": "Update client tidak hilang lagi setelah PC restart (cap gagal palsu dari penjaga tiap menit), status kunci Windows per PC di detail unit",
  "server": {
-  "sha256": "66f7c422dc1e94a64f4384d74935ea9e0a6a6d581f5f30b361df214ebefc89e9",
-  "size": 4611612
+  "sha256": "b65f38c4b5c203e1c816f7909083416832f20e694d47f5f226286dd65c7728fd",
+  "size": 4646515
  },
  "client": {
-  "sha256": "03f8d27a71163e06b7928e9ad4cf4e35b48cfc85baf0567a77449227ed72a5c3",
-  "size": 2967265
+  "sha256": "797563b0f14ce6d2d27f2ebd841b4da60d1a6df97a8be6f62949ff9fd6124bd0",
+  "size": 2969766
  },
- "sig": "jenAsLUivAr31QTgRvoz65TVOoBtr9UoaRa5SrpixLrmdb4xodfCbfBOCi0peoRmYgtpHqXfb0+xS/pl2uHqBA=="
+ "sig": "pzHz7IXu+n+g6NMp22KkArebUDTjkx3xmc1cQahju7CjqguEOeuMlg8/COoo0wNbaX6tL85nlEXviqAyvoicDg=="
 }
