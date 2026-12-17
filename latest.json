@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.7.1",
+ "version": "0.7.2",
  "date": "2026-12-17",
- "notes": "Member lama Cyberindo: import tanpa password, member membuat password baru saat login pertama di PC. Username yang sama boleh ada di Reguler dan VIP (PC memakai akun sesuai kategorinya). Import ribuan member sekaligus, username 1 karakter boleh, reset password member dari dashboard.",
+ "notes": "Daftar member per halaman (50 member per halaman) agar ringan setelah import ribuan member Cyberindo.",
  "server": {
-  "sha256": "e78ff0df8cf6ee875c83fd978f77a42fa428e00842e97e3ea9730cd118e3b849",
-  "size": 4610109
+  "sha256": "66f7c422dc1e94a64f4384d74935ea9e0a6a6d581f5f30b361df214ebefc89e9",
+  "size": 4611612
  },
  "client": {
-  "sha256": "1d7beff0dbf19420772d507fb1ed06a9847e19589708c6c92e80a9cbd8671163",
+  "sha256": "03f8d27a71163e06b7928e9ad4cf4e35b48cfc85baf0567a77449227ed72a5c3",
   "size": 2967265
  },
- "sig": "c6elfILl7ZVSSy9PBvPmzSgBpEgzL1Y5M9XopBfSFQi+AgFkgiwQz7yFeVd7wYRv9lGtLDxNszQshY87+1tUBQ=="
+ "sig": "jenAsLUivAr31QTgRvoz65TVOoBtr9UoaRa5SrpixLrmdb4xodfCbfBOCi0peoRmYgtpHqXfb0+xS/pl2uHqBA=="
 }
