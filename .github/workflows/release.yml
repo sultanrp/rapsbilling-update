@@ -1,5 +1,5 @@
 # Buat GitHub Release otomatis setiap ada versi baru (latest.json berubah).
-# Installer diambil dari folder installer/. Bila release versi itu sudah ada, dilewati.
+# Installer Windows (.exe) dan server Mac (.zip) diambil dari folder installer/. Bila release versi itu sudah ada, dilewati.
 name: Release otomatis
 on:
   push:
@@ -24,6 +24,6 @@ jobs:
             exit 0
           fi
           shopt -s nullglob
-          FILES=(installer/*-"$V"*.exe)
+          FILES=(installer/*-"$V"*.exe installer/*-"$V"*.zip)
           if [ ${#FILES[@]} -eq 0 ]; then echo "Installer v$V tidak ditemukan di installer/"; exit 1; fi
           gh release create "v$V" "${FILES[@]}" --target "$GITHUB_SHA" --title "RapsBilling v$V" --notes "$NOTES"
