@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.6.9",
- "date": "2026-12-16",
- "notes": "TV PS: sambungan ADB dijaga terus seperti DragonPlay (perbaikan TV tidak mau menyala), pilihan pakai adb.exe + cari adb.exe otomatis",
+ "version": "0.7.1",
+ "date": "2026-12-17",
+ "notes": "Member lama Cyberindo: import tanpa password, member membuat password baru saat login pertama di PC. Username yang sama boleh ada di Reguler dan VIP (PC memakai akun sesuai kategorinya). Import ribuan member sekaligus, username 1 karakter boleh, reset password member dari dashboard.",
  "server": {
-  "sha256": "0452993d74d95a096a9d317703b6881a968ae98fd1a3f75c3628446365ee88e8",
-  "size": 4637198
+  "sha256": "e78ff0df8cf6ee875c83fd978f77a42fa428e00842e97e3ea9730cd118e3b849",
+  "size": 4610109
  },
  "client": {
-  "sha256": "ae830ac5a790a70417dd60442f7e050b67b8397850fdd4c7f2f25bcdef3e58b7",
-  "size": 2964624
+  "sha256": "1d7beff0dbf19420772d507fb1ed06a9847e19589708c6c92e80a9cbd8671163",
+  "size": 2967265
  },
- "sig": "oAwjGZhr0/X8e3q3R+3a/wWTBegzL9BINkUDyCIuEgnHPwhLV2ATbevJMrP61hbz8ZC09HvSFP6d5RcsVC5pBA=="
+ "sig": "c6elfILl7ZVSSy9PBvPmzSgBpEgzL1Y5M9XopBfSFQi+AgFkgiwQz7yFeVd7wYRv9lGtLDxNszQshY87+1tUBQ=="
 }
