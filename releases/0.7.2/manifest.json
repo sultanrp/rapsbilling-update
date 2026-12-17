@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.7.2",
+ "date": "2026-12-17",
+ "notes": "Daftar member per halaman (50 member per halaman) agar ringan setelah import ribuan member Cyberindo.",
+ "server": {
+  "sha256": "66f7c422dc1e94a64f4384d74935ea9e0a6a6d581f5f30b361df214ebefc89e9",
+  "size": 4611612
+ },
+ "client": {
+  "sha256": "03f8d27a71163e06b7928e9ad4cf4e35b48cfc85baf0567a77449227ed72a5c3",
+  "size": 2967265
+ },
+ "sig": "jenAsLUivAr31QTgRvoz65TVOoBtr9UoaRa5SrpixLrmdb4xodfCbfBOCi0peoRmYgtpHqXfb0+xS/pl2uHqBA=="
+}
