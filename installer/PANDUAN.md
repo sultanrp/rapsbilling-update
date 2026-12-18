@@ -1,4 +1,4 @@
-# Billing Rapsstation (prototipe v0.7.5)
+# Billing Rapsstation (prototipe v0.7.6)
 
 Aplikasi billing gabungan warnet (PC) dan rental PS. Terdiri dari dua aplikasi Windows:
 
@@ -13,11 +13,17 @@ Pembayaran tidak ada di aplikasi ini. Tagihan dan top up tetap dibayar lewat QRI
 
 | File / folder | Keterangan |
 | --- | --- |
-| `RapsBillingServer-Setup-0.7.5-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
-| `RapsBillingClient-Setup-0.7.5.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
+| `RapsBillingServer-Setup-0.7.6-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
+| `RapsBillingClient-Setup-0.7.6.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
 | `RapsBilling-v0.6.1-lokal-portable.zip` | Versi tanpa installer (folder RapsBillingServer dan RapsBillingClient) |
 
 Versi cloud belum dikirim dulu sampai versi lokal sudah pas.
+
+## Yang baru di v0.7.6
+
+- Perbaikan: akun admin yang login di PC client sekarang benar-benar bisa membuka Task Manager, Run dan CMD. Client mengecek kunci Windows tiap 10 detik: selama mode admin, kunci yang terpasang lagi langsung dibuka. Di mode biasa, kunci yang hilang (mis. dibuka lewat `buka-kunci-windows.bat`) dipasang lagi.
+- File baru `kunci-windows.bat` di folder client (ikut installer): klik dua kali untuk memasang lagi kunci Windows setelah dibuka dengan `buka-kunci-windows.bat`. Client yang ter-update lewat LAN tidak mendapat file .bat baru; salin manual dari folder rilis bila perlu.
+- Catatan: `buka-kunci-windows.bat` hanya bertahan bila client ditutup dulu (Ctrl+Alt+Shift+Q) atau sedang mode admin; kalau client jalan biasa, kuncinya dipasang lagi dalam 10 detik.
 
 ## Yang baru di v0.7.5
 

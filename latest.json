@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.7.5",
+ "version": "0.7.6",
  "date": "2026-12-18",
- "notes": "Mode admin membuka kunci Windows level komputer (mis. sisa Cyberindo); kunci luar tampil di detail unit",
+ "notes": "Perbaikan: akun admin di PC client bisa membuka Task Manager/Run/CMD (kunci Windows dicek ulang tiap 10 detik sesuai mode). Kunci yang dibuka di mode biasa dipasang lagi otomatis. File baru kunci-windows.bat.",
  "server": {
-  "sha256": "d5c283d91f44993cdf22f0b90a05dd9ff0416e0768cd2aad95b4975076d25a0c",
+  "sha256": "d13a0ce8bd96f48903f0c5cf87e66255d2316b6e5c74fd3dca85477aa1903f8a",
   "size": 4647342
  },
  "client": {
-  "sha256": "d8406464dc3e6309d062ef87cfd67146974d864e01f9ca3e4d156bbdbaeb655e",
-  "size": 2971397
+  "sha256": "1c274d8c337618b3292768202c337919acae6c2fe41e9dcf48e06db0a8cc67c5",
+  "size": 2972941
  },
- "sig": "nBr47sToqpzdi5ZR3pKdAf6O31nEv+TamP8gVB2aL++GsCxewk3cEi8SBoDLRLzMt/Xbh8iKXpZLoZmYOWK+CA=="
+ "sig": "vNXDaIzQGjo1YN4sAdSg4t4yicWpXQ7D3A6I5GaijS8d1vU/HJk+/REB+JPlQaKkKx7mYoSlVBvzjx6BkVsaAA=="
 }
