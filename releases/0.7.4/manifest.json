@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.7.4",
+ "date": "2026-12-18",
+ "notes": "Deposit Rp disembunyikan di halaman Member, detail member hanya menampilkan jam jenis akunnya",
+ "server": {
+  "sha256": "2b3c1e30a2069ee324c11169c66050be1a58cfa909d2ab4d2a8c69eefd22cb4e",
+  "size": 4646774
+ },
+ "client": {
+  "sha256": "5c3bd4cc4c9789b9b68da53d4b653c6077512f3614bf0c90b33dc54110f06666",
+  "size": 2969766
+ },
+ "sig": "5BtaJtGP1287H8MFerHX1UhuV8luZSsR4rdnPcUQ4aF9e+f8njxXb1/rEDk/TJ48ONPV/IXBiWmjygYmkCIiCw=="
+}

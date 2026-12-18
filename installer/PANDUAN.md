@@ -1,4 +1,4 @@
-# Billing Rapsstation (prototipe v0.7.3)
+# Billing Rapsstation (prototipe v0.7.4)
 
 Aplikasi billing gabungan warnet (PC) dan rental PS. Terdiri dari dua aplikasi Windows:
 
@@ -13,11 +13,16 @@ Pembayaran tidak ada di aplikasi ini. Tagihan dan top up tetap dibayar lewat QRI
 
 | File / folder | Keterangan |
 | --- | --- |
-| `RapsBillingServer-Setup-0.7.3-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
-| `RapsBillingClient-Setup-0.7.3.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
+| `RapsBillingServer-Setup-0.7.4-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
+| `RapsBillingClient-Setup-0.7.4.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
 | `RapsBilling-v0.6.1-lokal-portable.zip` | Versi tanpa installer (folder RapsBillingServer dan RapsBillingClient) |
 
 Versi cloud belum dikirim dulu sampai versi lokal sudah pas.
+
+## Yang baru di v0.7.4
+
+- **Deposit Rp disembunyikan** di halaman Member (kartu ringkasan, detail member, pilih member saat mulai sesi, koreksi saldo). Hanya tampil bila member masih punya sisa deposit lama.
+- Detail member hanya menampilkan saldo jam **jenis akunnya** (misal hanya PC VIP untuk akun VIP).
 
 ## Yang baru di v0.7.3
 
@@ -61,9 +66,9 @@ Versi cloud belum dikirim dulu sampai versi lokal sudah pas.
 
 - **Penanda mode demo**: selama Mode demo aktif, di bawah menu muncul pita oranye "MODE DEMO aktif". Pastikan pita ini **tidak ada** sebelum cabang buka. Kalau ada: Kelola > Pengaturan > Backup > Keluar mode demo.
 - Ringkas langkah uji coba (detail di checklist uji cabang):
-  1. Di PC operator: pasang `RapsBillingServer-Setup-0.7.3-lokal.exe`. Pastikan port 8080 belum dipakai aplikasi lain (`netstat -ano | findstr :8080`).
+  1. Di PC operator: pasang `RapsBillingServer-Setup-0.7.4-lokal.exe`. Pastikan port 8080 belum dipakai aplikasi lain (`netstat -ano | findstr :8080`).
   2. Pengaturan > Update: isi token GitHub agar server dan client dapat update otomatis berikutnya.
-  3. Pasang `RapsBillingClient-Setup-0.7.3.exe` hanya di image CCBoot untuk PC uji (tanpa client Cyberindo di image itu), isi IP PC operator.
+  3. Pasang `RapsBillingClient-Setup-0.7.4.exe` hanya di image CCBoot untuk PC uji (tanpa client Cyberindo di image itu), isi IP PC operator.
   4. Nyalakan PC uji: PC otomatis terdaftar di Komputer & PS. Cek versi client di layar kunci = 0.6.5.
   5. TV PS tidak dimasukkan ke RapsBilling selama uji coba.
 
@@ -353,7 +358,7 @@ Tidak dibuat (sesuai keputusan): penjualan F&B, produk, stok, stock opname, poin
 
 ## 1. Pasang server di PC operator
 
-1. Jalankan **RapsBillingServer-Setup-0.7.3-lokal.exe (atau -cloud.exe)** di PC operator.
+1. Jalankan **RapsBillingServer-Setup-0.7.4-lokal.exe (atau -cloud.exe)** di PC operator.
 2. Di halaman port, biarkan 8080 kecuali port itu sudah dipakai aplikasi lain.
 3. Installer otomatis:
    - memasang ke `C:\RapsBilling\Server`;
@@ -394,7 +399,7 @@ Catatan ADB bawaan:
 ## 2. Pasang client di PC warnet (CCBoot)
 
 1. Di server CCBoot, masuk mode **Super User** untuk satu PC client.
-2. Jalankan **RapsBillingClient-Setup-0.7.3.exe**.
+2. Jalankan **RapsBillingClient-Setup-0.7.4.exe**.
 3. Di halaman **Alamat server billing**, isi IP PC operator (contoh `192.168.1.10`) dan port (8080).
    - Jika IP dikosongkan, client mencari server sendiri di jaringan lewat UDP 47130.
    - Jika IP yang diisi salah atau berubah, client juga otomatis mencari server setelah beberapa kali gagal terhubung.
@@ -404,7 +409,7 @@ Catatan ADB bawaan:
 5. Selesai. Simpan perubahan image di CCBoot seperti biasa. Semua PC yang boot dari image itu akan punya client.
 6. Di dashboard **Pengaturan > Unit**, daftarkan setiap PC dengan **Kode unit = nama komputer** client. Tombol **Tambah banyak** bisa membuat PC-01 sampai PC-28 sekaligus. Kategori bisa diatur nanti dari **Harga & Paket > Atur unit**.
 
-Pemasangan tanpa tampilan (untuk teknisi): `RapsBillingClient-Setup-0.7.3.exe /S /IP=192.168.1.10 /PORT=8080`. Opsi lain: `/UNIT=PC-01`, `/NOLOCK`, `/NOAUTOSTART`.
+Pemasangan tanpa tampilan (untuk teknisi): `RapsBillingClient-Setup-0.7.4.exe /S /IP=192.168.1.10 /PORT=8080`. Opsi lain: `/UNIT=PC-01`, `/NOLOCK`, `/NOAUTOSTART`.
 
 Menutup client (untuk teknisi): tekan **Ctrl+Alt+Shift+Q** di layar kunci, lalu masukkan password admin dashboard.
 

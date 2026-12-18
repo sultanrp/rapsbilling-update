@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.7.3",
- "date": "2026-12-17",
- "notes": "Update client tidak hilang lagi setelah PC restart (cap gagal palsu dari penjaga tiap menit), status kunci Windows per PC di detail unit",
+ "version": "0.7.4",
+ "date": "2026-12-18",
+ "notes": "Deposit Rp disembunyikan di halaman Member, detail member hanya menampilkan jam jenis akunnya",
  "server": {
-  "sha256": "b65f38c4b5c203e1c816f7909083416832f20e694d47f5f226286dd65c7728fd",
-  "size": 4646515
+  "sha256": "2b3c1e30a2069ee324c11169c66050be1a58cfa909d2ab4d2a8c69eefd22cb4e",
+  "size": 4646774
  },
  "client": {
-  "sha256": "797563b0f14ce6d2d27f2ebd841b4da60d1a6df97a8be6f62949ff9fd6124bd0",
+  "sha256": "5c3bd4cc4c9789b9b68da53d4b653c6077512f3614bf0c90b33dc54110f06666",
   "size": 2969766
  },
- "sig": "pzHz7IXu+n+g6NMp22KkArebUDTjkx3xmc1cQahju7CjqguEOeuMlg8/COoo0wNbaX6tL85nlEXviqAyvoicDg=="
+ "sig": "5BtaJtGP1287H8MFerHX1UhuV8luZSsR4rdnPcUQ4aF9e+f8njxXb1/rEDk/TJ48ONPV/IXBiWmjygYmkCIiCw=="
 }
