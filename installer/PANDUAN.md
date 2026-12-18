@@ -23,6 +23,7 @@ Versi cloud belum dikirim dulu sampai versi lokal sudah pas.
 
 - **Deposit Rp disembunyikan** di halaman Member (kartu ringkasan, detail member, pilih member saat mulai sesi, koreksi saldo). Hanya tampil bila member masih punya sisa deposit lama.
 - Detail member hanya menampilkan saldo jam **jenis akunnya** (misal hanya PC VIP untuk akun VIP).
+- **Mode admin di PC client** sekarang juga membuka kunci Windows level komputer (HKLM) yang bukan dari RapsBilling, misalnya sisa Cyberindo (Task Manager, CMD, Run, regedit), bila client punya hak admin. Baris "Kunci Windows" di detail unit menampilkan kunci luar seperti itu. Bila client tidak punya hak admin, hapus sekali lewat regedit di superuser.
 
 ## Yang baru di v0.7.3
 
