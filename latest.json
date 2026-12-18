@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.7.4",
+ "version": "0.7.5",
  "date": "2026-12-18",
- "notes": "Deposit Rp disembunyikan di halaman Member, detail member hanya menampilkan jam jenis akunnya",
+ "notes": "Mode admin membuka kunci Windows level komputer (mis. sisa Cyberindo); kunci luar tampil di detail unit",
  "server": {
-  "sha256": "2b3c1e30a2069ee324c11169c66050be1a58cfa909d2ab4d2a8c69eefd22cb4e",
-  "size": 4646774
+  "sha256": "d5c283d91f44993cdf22f0b90a05dd9ff0416e0768cd2aad95b4975076d25a0c",
+  "size": 4647342
  },
  "client": {
-  "sha256": "5c3bd4cc4c9789b9b68da53d4b653c6077512f3614bf0c90b33dc54110f06666",
-  "size": 2969766
+  "sha256": "d8406464dc3e6309d062ef87cfd67146974d864e01f9ca3e4d156bbdbaeb655e",
+  "size": 2971397
  },
- "sig": "5BtaJtGP1287H8MFerHX1UhuV8luZSsR4rdnPcUQ4aF9e+f8njxXb1/rEDk/TJ48ONPV/IXBiWmjygYmkCIiCw=="
+ "sig": "nBr47sToqpzdi5ZR3pKdAf6O31nEv+TamP8gVB2aL++GsCxewk3cEi8SBoDLRLzMt/Xbh8iKXpZLoZmYOWK+CA=="
 }
