@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.7.6",
+ "date": "2026-12-18",
+ "notes": "Perbaikan: akun admin di PC client bisa membuka Task Manager/Run/CMD (kunci Windows dicek ulang tiap 10 detik sesuai mode). Kunci yang dibuka di mode biasa dipasang lagi otomatis. File baru kunci-windows.bat.",
+ "server": {
+  "sha256": "d13a0ce8bd96f48903f0c5cf87e66255d2316b6e5c74fd3dca85477aa1903f8a",
+  "size": 4647342
+ },
+ "client": {
+  "sha256": "1c274d8c337618b3292768202c337919acae6c2fe41e9dcf48e06db0a8cc67c5",
+  "size": 2972941
+ },
+ "sig": "vNXDaIzQGjo1YN4sAdSg4t4yicWpXQ7D3A6I5GaijS8d1vU/HJk+/REB+JPlQaKkKx7mYoSlVBvzjx6BkVsaAA=="
+}
