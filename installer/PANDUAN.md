@@ -1,4 +1,4 @@
-# Billing Rapsstation (prototipe v0.7.6)
+# Billing Rapsstation (prototipe v0.7.7)
 
 Aplikasi billing gabungan warnet (PC) dan rental PS. Terdiri dari dua aplikasi Windows:
 
@@ -13,11 +13,17 @@ Pembayaran tidak ada di aplikasi ini. Tagihan dan top up tetap dibayar lewat QRI
 
 | File / folder | Keterangan |
 | --- | --- |
-| `RapsBillingServer-Setup-0.7.6-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
-| `RapsBillingClient-Setup-0.7.6.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
+| `RapsBillingServer-Setup-0.7.7-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
+| `RapsBillingClient-Setup-0.7.7.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
 | `RapsBilling-v0.6.1-lokal-portable.zip` | Versi tanpa installer (folder RapsBillingServer dan RapsBillingClient) |
 
 Versi cloud belum dikirim dulu sampai versi lokal sudah pas.
+
+## Yang baru di v0.7.7
+
+- TV PS sekarang dimatikan dengan **Gambar nonaktif** (menu TV Xiaomi Setelan > Daya > Gambar nonaktif), bukan SLEEP. Layar gelap tetapi TV tetap tersambung jaringan, jadi tombol On dan sesi baru bisa menyalakannya lagi dari billing. Diuji di TV Xiaomi 43" Rapsstation HI: SLEEP (dari RapsBilling maupun DragonPlay) membuat TV memutus jaringan sehingga hanya bisa dinyalakan pakai remote.
+- Pilihan di Kelola > Pengaturan > Umum: "Cara mematikan TV PS" = Gambar nonaktif (bawaan) atau Tidur (SLEEP).
+- Catatan: TV yang dimatikan pakai remote atau dicabut listriknya tetap tidak bisa dinyalakan dari billing. Jangan matikan TV PS pakai remote.
 
 ## Yang baru di v0.7.6
 
