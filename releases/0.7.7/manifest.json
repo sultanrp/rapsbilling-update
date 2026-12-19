@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.7.7",
+ "date": "2026-12-19",
+ "notes": "TV PS dimatikan dengan Gambar nonaktif (TV tetap tersambung jaringan, bisa dinyalakan lagi dari billing). Pilihan di Pengaturan > Umum: Gambar nonaktif / Tidur (SLEEP).",
+ "server": {
+  "sha256": "4eb6ec8be40b09293e211461e27432a879acbfea2cf92915306b80a0b4792bcd",
+  "size": 4650127
+ },
+ "client": {
+  "sha256": "09ae6b92ad60ed9d02a336b5599b4a796f07f65bcf84c596573529bfbfce411d",
+  "size": 2972941
+ },
+ "sig": "YG4QOR1VmHaW95urqmuJsrqSrLhdx8yVymGSHPOnWUKYyJil2ClixEidEH6RK3ePBGS5P1oF7/5uAyJKPf48Aw=="
+}
