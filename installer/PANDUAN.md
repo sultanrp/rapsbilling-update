@@ -1,4 +1,4 @@
-# Billing Rapsstation (prototipe v0.7.7)
+# Billing Rapsstation (prototipe v0.7.8)
 
 Aplikasi billing gabungan warnet (PC) dan rental PS. Terdiri dari dua aplikasi Windows:
 
@@ -13,11 +13,17 @@ Pembayaran tidak ada di aplikasi ini. Tagihan dan top up tetap dibayar lewat QRI
 
 | File / folder | Keterangan |
 | --- | --- |
-| `RapsBillingServer-Setup-0.7.7-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
-| `RapsBillingClient-Setup-0.7.7.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
+| `RapsBillingServer-Setup-0.7.8-lokal.exe` | Installer server (Versi lokal) untuk PC operator |
+| `RapsBillingClient-Setup-0.7.8.exe` | Installer client, meminta IP PC operator seperti installer Cyberindo |
 | `RapsBilling-v0.6.1-lokal-portable.zip` | Versi tanpa installer (folder RapsBillingServer dan RapsBillingClient) |
 
 Versi cloud belum dikirim dulu sampai versi lokal sudah pas.
+
+## Yang baru di v0.7.8
+
+- **Komputer & PS**: panel detail di kiri sekarang tersembunyi. Klik kiri sebuah unit untuk memunculkannya, tutup dengan tombol X atau Esc. Klik dua kali tetap membuka detail lengkap, klik kanan tetap membuka menu.
+- **Komputer & PS**: pilihan "Semua unit" diganti dua tombol, **Warnet** dan **Rental**. Klik tombol yang sedang aktif sekali lagi untuk menampilkan semua unit.
+- **Chat**: ada kolom cari di atas daftar PC. Bisa dicari dengan nama device, atau nama/username member yang sedang main. Nama yang sedang main juga tampil di daftar.
 
 ## Yang baru di v0.7.7
 
