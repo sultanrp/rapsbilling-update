@@ -1,15 +1,15 @@
 {
  "format": 1,
- "version": "0.7.7",
- "date": "2026-12-19",
- "notes": "TV PS dimatikan dengan Gambar nonaktif (TV tetap tersambung jaringan, bisa dinyalakan lagi dari billing). Pilihan di Pengaturan > Umum: Gambar nonaktif / Tidur (SLEEP).",
+ "version": "0.7.8",
+ "date": "2026-12-24",
+ "notes": "Komputer & PS: panel detail muncul saat unit diklik, filter jadi tombol Warnet dan Rental. Chat: cari nama device atau member yang sedang main.",
  "server": {
-  "sha256": "4eb6ec8be40b09293e211461e27432a879acbfea2cf92915306b80a0b4792bcd",
-  "size": 4650127
+  "sha256": "e067e0252e2032134f826c4c7fe6ca497666526dad496bc468bf4ae48bb150d6",
+  "size": 4652261
  },
  "client": {
-  "sha256": "09ae6b92ad60ed9d02a336b5599b4a796f07f65bcf84c596573529bfbfce411d",
+  "sha256": "9daa9a8c1c8eb25a174e070e5dda91c9a7295c1bafeb2f2ed37da690953d9f0d",
   "size": 2972941
  },
- "sig": "YG4QOR1VmHaW95urqmuJsrqSrLhdx8yVymGSHPOnWUKYyJil2ClixEidEH6RK3ePBGS5P1oF7/5uAyJKPf48Aw=="
+ "sig": "vdmgTzs+sAdjisTf5JFRH01Z1WByo4npznrwrS2UlugMW+04SDMi/QgKVd0Vy3Ws8cVfu8/wxtML1gKPMXUfCA=="
 }

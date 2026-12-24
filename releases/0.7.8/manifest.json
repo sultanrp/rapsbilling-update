@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "version": "0.7.8",
+ "date": "2026-12-24",
+ "notes": "Komputer & PS: panel detail muncul saat unit diklik, filter jadi tombol Warnet dan Rental. Chat: cari nama device atau member yang sedang main.",
+ "server": {
+  "sha256": "e067e0252e2032134f826c4c7fe6ca497666526dad496bc468bf4ae48bb150d6",
+  "size": 4652261
+ },
+ "client": {
+  "sha256": "9daa9a8c1c8eb25a174e070e5dda91c9a7295c1bafeb2f2ed37da690953d9f0d",
+  "size": 2972941
+ },
+ "sig": "vdmgTzs+sAdjisTf5JFRH01Z1WByo4npznrwrS2UlugMW+04SDMi/QgKVd0Vy3Ws8cVfu8/wxtML1gKPMXUfCA=="
+}
